@@ -1,0 +1,19 @@
+.text {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #f1cbcb;
+  padding: 20px;
+  background-color: #4e3030;
+  border: 1px solid #000000;
+  width: 444px;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 28px;
+}
+
+body {
+  background-color: #2c1a1a;
+  margin: 0;
+  padding: 0;
+}
